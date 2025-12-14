@@ -1,0 +1,142 @@
+/**
+ * APNA-MENS - Responsive Styles
+ * Mobile-first responsive breakpoints
+ */
+
+/* Mobile First - Base styles are for mobile */
+
+/* Small devices (landscape phones, 640px and up) */
+@media (min-width: 640px) {
+  .container {
+    padding: 0 var(--spacing-lg);
+  }
+  
+  .hero-title {
+    font-size: var(--font-size-5xl);
+  }
+  
+  .section-title h2 {
+    font-size: var(--font-size-4xl);
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .container {
+    padding: 0 var(--spacing-xl);
+  }
+  
+  .hero {
+    min-height: 700px;
+  }
+  
+  .hero-title {
+    font-size: 4rem;
+  }
+  
+  .hero-subtitle {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .navbar-nav {
+    gap: var(--spacing-xl);
+  }
+  
+  .product-card-info {
+    padding: var(--spacing-lg);
+  }
+}
+
+/* Large devices (desktops, 1024px and up) */
+@media (min-width: 1024px) {
+  .hero {
+    min-height: 800px;
+  }
+  
+  .hero-title {
+    font-size: 5rem;
+  }
+  
+  .section {
+    padding: var(--spacing-4xl) 0;
+  }
+  
+  .footer-content {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Extra large devices (large desktops, 1280px and up) */
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+  
+  .hero-content {
+    max-width: 900px;
+  }
+}
+
+/* Extra extra large devices (larger desktops, 1536px and up) */
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1536px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .header,
+  .footer,
+  .navbar-actions,
+  .product-card-actions,
+  .btn {
+    display: none !important;
+  }
+  
+  body {
+    background: white;
+    color: black;
+  }
+  
+  .card,
+  .product-card {
+    border: 1px solid #ccc;
+    page-break-inside: avoid;
+  }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Optimize for retina displays */
+  img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Landscape Orientation */
+@media (orientation: landscape) and (max-height: 500px) {
+  .hero {
+    min-height: 500px;
+  }
+  
+  .header-content {
+    padding: var(--spacing-sm) 0;
+    min-height: 60px;
+  }
+}
+
+/* Dark Mode Media Query (for future light mode support) */
+@media (prefers-color-scheme: light) {
+  /* Keep dark theme as default */
+}
+
+
+
+
+
+
+
+
+
